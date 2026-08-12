@@ -1,0 +1,6 @@
+{
+  "name": "JovTech",
+  "description": "Platform E-Commerce & Custom PC Builder Hardware dan Digital Software License",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
